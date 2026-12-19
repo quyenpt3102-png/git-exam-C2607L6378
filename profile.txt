@@ -1,1 +1,4 @@
 C2607L6378 - Git Exam
+
+Them noi dung cho profile
+Them noi dung de dung git amend
